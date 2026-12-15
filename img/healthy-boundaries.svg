@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="79" y1="60" x2="1111" y2="851" gradientUnits="userSpaceOnUse"><stop stop-color="#f8f7fb"/><stop offset="1" stop-color="#e8eaf1"/></linearGradient>
+    <linearGradient id="aura" x1="431" y1="286" x2="782" y2="640" gradientUnits="userSpaceOnUse"><stop stop-color="#4b2a8c"/><stop offset="1" stop-color="#d4457f"/></linearGradient>
+    <filter id="shadow" x="154" y="150" width="893" height="629" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feDropShadow dx="10" dy="16" stdDeviation="18" flood-color="#635b78" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="1200" height="900" rx="56" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <circle cx="503" cy="452" r="206" fill="#e2deeb"/>
+    <circle cx="697" cy="452" r="206" fill="#f3dfe9"/>
+    <path d="M600 620s-121-73-121-151c0-40 29-69 67-69 24 0 43 14 54 34 11-20 30-34 54-34 38 0 67 29 67 69 0 78-121 151-121 151Z" fill="url(#aura)"/>
+  </g>
+  <circle cx="503" cy="452" r="253" stroke="#4b2a8c" stroke-opacity=".42" stroke-width="4" stroke-dasharray="9 13"/>
+  <circle cx="697" cy="452" r="253" stroke="#d4457f" stroke-opacity=".42" stroke-width="4" stroke-dasharray="9 13"/>
+  <rect x="209" y="211" width="210" height="70" rx="35" fill="#f8f7fb"/>
+  <path d="M245 246h137" stroke="#4b2a8c" stroke-width="8" stroke-linecap="round"/>
+  <rect x="781" y="632" width="210" height="70" rx="35" fill="#f8f7fb"/>
+  <path d="M817 667h137" stroke="#d4457f" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="70" x2="1050" y2="850" gradientUnits="userSpaceOnUse"><stop stop-color="#f6f5fb"/><stop offset="1" stop-color="#eee8f2"/></linearGradient>
+    <linearGradient id="aura" x1="345" y1="245" x2="844" y2="672" gradientUnits="userSpaceOnUse"><stop stop-color="#4b2a8c"/><stop offset="1" stop-color="#d4457f"/></linearGradient>
+    <filter id="shadow" x="170" y="126" width="862" height="690" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feDropShadow dx="12" dy="18" stdDeviation="20" flood-color="#6e6380" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1200" height="900" rx="56" fill="url(#bg)"/>
+  <circle cx="602" cy="447" r="290" fill="#fff" fill-opacity=".42"/>
+  <circle cx="603" cy="447" r="240" stroke="#d7d0e3" stroke-width="2" stroke-dasharray="6 14"/>
+  <g filter="url(#shadow)">
+    <path d="M602 659S340 511 340 350c0-83 66-145 148-145 52 0 91 28 114 70 23-42 63-70 114-70 83 0 148 62 148 145 0 161-262 309-262 309Z" fill="url(#aura)"/>
+    <path d="M602 591S411 477 411 355c0-51 38-89 84-89 49 0 78 35 107 84 29-49 58-84 107-84 46 0 84 38 84 89 0 122-191 236-191 236Z" fill="#f3edf6"/>
+    <path d="M602 517s-113-71-113-148c0-35 25-61 57-61 24 0 43 14 56 39 13-25 32-39 56-39 32 0 57 26 57 61 0 77-113 148-113 148Z" fill="url(#aura)"/>
+  </g>
+  <g fill="#4b2a8c">
+    <circle cx="278" cy="339" r="8"/><circle cx="327" cy="247" r="5"/><circle cx="859" cy="283" r="7"/><circle cx="912" cy="394" r="5"/><circle cx="823" cy="668" r="6"/><circle cx="371" cy="637" r="5"/>
+  </g>
+  <g stroke="#d4457f" stroke-linecap="round" stroke-width="4">
+    <path d="m271 409 35 35 55-2"/><path d="m842 492 48-30 47 5"/><path d="m404 708 45 26 39-9"/>
+  </g>
+  <g fill="#d4457f">
+    <circle cx="271" cy="409" r="7"/><circle cx="361" cy="442" r="7"/><circle cx="842" cy="492" r="7"/><circle cx="937" cy="467" r="7"/><circle cx="404" cy="708" r="7"/><circle cx="488" cy="725" r="7"/>
+  </g>
+</svg>

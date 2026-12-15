@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="84" y1="58" x2="1114" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8f7fb"/>
+      <stop offset="1" stop-color="#e9e9f0"/>
+    </linearGradient>
+    <linearGradient id="aura" x1="416" y1="297" x2="794" y2="665" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4b2a8c"/>
+      <stop offset="1" stop-color="#d4457f"/>
+    </linearGradient>
+    <filter id="shadow" x="146" y="146" width="908" height="652" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="10" dy="16" stdDeviation="18" flood-color="#615b76" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" rx="56" fill="url(#bg)"/>
+  <circle cx="600" cy="450" r="310" fill="#fff" fill-opacity=".38"/>
+  <g filter="url(#shadow)">
+    <rect x="244" y="190" width="712" height="520" rx="38" fill="#f9f8fb"/>
+    <rect x="298" y="250" width="260" height="132" rx="28" fill="#e2deeb"/>
+    <path d="M346 300h164m-164 34h112" stroke="#4b2a8c" stroke-width="10" stroke-linecap="round"/>
+    <path d="M374 382v30l34-29" fill="#e2deeb"/>
+    <rect x="642" y="250" width="260" height="132" rx="28" fill="#f3dfe9"/>
+    <path d="M690 316c0-22 17-39 38-39 18 0 30 10 39 28 9-18 21-28 39-28 21 0 38 17 38 39 0 32-77 72-77 72s-77-40-77-72Z" fill="#d4457f"/>
+    <path d="M453 618c10-77 50-119 113-119s103 42 113 119" fill="#e2deeb"/>
+    <path d="M521 484c0-42 21-69 56-69s56 27 56 69v15H521v-15Z" fill="#4b2a8c"/>
+    <circle cx="577" cy="466" r="48" fill="#f3dfe9"/>
+    <path d="M747 618c10-77 50-119 113-119s103 42 113 119" fill="#f3dfe9"/>
+    <path d="M815 484c0-42 21-69 56-69s56 27 56 69v15H815v-15Z" fill="#d4457f"/>
+    <circle cx="871" cy="466" r="48" fill="#e2deeb"/>
+    <path d="M616 546c20-27 53-27 73 0m-73 28c20-27 53-27 73 0" stroke="url(#aura)" stroke-width="9" stroke-linecap="round"/>
+    <path d="M706 555c0 31-25 56-56 56" stroke="url(#aura)" stroke-width="9" stroke-linecap="round"/>
+    <path d="m638 605 12 7-2-14" fill="#d4457f"/>
+  </g>
+  <g fill="#d4457f">
+    <circle cx="600" cy="145" r="8"/>
+    <circle cx="600" cy="755" r="8"/>
+    <circle cx="150" cy="450" r="6"/>
+    <circle cx="1050" cy="450" r="6"/>
+  </g>
+</svg>
