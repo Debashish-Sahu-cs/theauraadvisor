@@ -245,7 +245,7 @@ svg.i {
 }
 
 /* ---------- Hero ---------- */
-.hero { padding: 44px 0 84px; overflow: hidden; }
+.hero { position: relative; padding: 44px 0 84px; overflow: hidden; }
 .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 4vw, 56px); align-items: center; }
 .hero h1 { max-width: 660px; font-size: clamp(2.7rem, 4.7vw, 3.8rem); line-height: 1.02; text-wrap: balance; }
 .hero p.lead { max-width: 500px; margin-bottom: 24px; font-size: 1rem; line-height: 1.55; text-wrap: pretty; }
@@ -696,9 +696,11 @@ svg.i {
 .contact-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 40px; align-items: start; }
 .contact-info { padding: 44px 38px; }
 .contact-item { display: flex; gap: 18px; align-items: center; padding: 18px 0; }
+.contact-item > div { min-width: 0; }
 .contact-item + .contact-item { border-top: 1px solid rgba(196, 199, 208, .6); }
 .contact-item small { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-mute); }
 .contact-item strong { font-size: 1rem; font-weight: 600; }
+.contact-item a { overflow-wrap: anywhere; }
 .hours { margin-top: 26px; padding: 22px 24px; border-radius: 18px; box-shadow: var(--inset-sm); font-size: .9rem; }
 .hours div { display: flex; justify-content: space-between; padding: 5px 0; color: var(--ink-soft); }
 
@@ -837,7 +839,7 @@ svg.i {
   .reader-inner { padding: 30px 24px 36px; }
   .rating-summary { padding: 26px; }
   .chart-card { padding: 24px 20px; }
-  .carousel-viewport { padding: 24px 14px 34px; margin: -24px -14px -34px; }
+  .carousel-viewport { padding: 24px 14px 34px; margin: -24px -12px -34px; }
   .hero-stat { min-width: 0; flex: 1 1 130px; }
   .hero-actions .btn { max-width: 100%; }
   .cta-panel { padding: 48px 26px; }
