@@ -533,6 +533,33 @@
 
   $$('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
+  $$('.newsletter').forEach((form) => {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const input = $('input', form);
+      const button = $('button', form);
+      button.disabled = true;
+      try {
+        const res = await fetch(form.action, {
+          method: form.method,
+          headers: {
+            'Accept': 'application/json',
+            'Content-Type': 'application/x-www-form-urlencoded'
+          },
+          body: new URLSearchParams(new FormData(form)).toString()
+        });
+        if (!res.ok) throw new Error(res.status);
+        input.value = '';
+        button.textContent = 'Subscribed';
+      } catch (err) {
+        button.textContent = 'Try again';
+        console.error('Newsletter submission failed', err);
+      } finally {
+        button.disabled = false;
+      }
+    });
+  });
+
   /* Contact form — submits to Formspree via AJAX, falls back to normal POST */
   const form = $('#contactForm');
   if (form) {
