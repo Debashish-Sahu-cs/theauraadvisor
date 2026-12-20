@@ -121,7 +121,7 @@
           <ul>
             <li>One thoughtful essay a month on love, partnership and growth.</li>
           </ul>
-          <form class="newsletter" onsubmit="event.preventDefault(); this.querySelector('input').value=''; this.querySelector('button').textContent='Subscribed';">
+          <form class="newsletter" method="POST" action="https://formspree.io/f/xbgyzdvp">
             <input type="email" name="email" placeholder="Your email" aria-label="Email for newsletter" required />
             <button class="btn btn-primary" type="submit" aria-label="Subscribe to The Aura Letter">Join</button>
           </form>
