@@ -23,7 +23,7 @@
   <meta name="twitter:image" content="https://theauraadvisor.com/img/relationship-hero.svg" />
 
   <meta name="theme-color" content="#e6e8ee" />
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="./img/main-logo.webp" type="image/webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -117,14 +117,12 @@
           <span class="eyebrow">Send a note</span>
           <h2 style="font-size:2.3rem">How can we help?</h2>
           <p style="margin-bottom:32px">Your message is private and will only be seen by our advisory team.</p>
-          <form name="contact" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field" id="contactForm">
-            <input type="hidden" name="form-name" value="contact" />
-            <p class="hp" aria-hidden="true"><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <form name="contact" method="POST" action="https://formspree.io/f/xbgyzdvp" id="contactForm">
             <div class="field-row">
               <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your full name" autocomplete="name" required /></div>
               <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required /></div>
             </div>
-            <div class="field"><label for="note">Note</label><textarea id="note" name="note" placeholder="A little about your situation, and what you hope for" required></textarea></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="A little about your situation, and what you hope for" required></textarea></div>
             <button type="submit" class="btn btn-primary">Send message <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow" /></svg></button>
             <p class="form-status" role="status" aria-live="polite"></p>
           </form>
@@ -171,7 +169,7 @@
             <li>One thoughtful essay a month on love, partnership and growth.</li>
           </ul>
           <form class="newsletter" onsubmit="event.preventDefault(); this.querySelector('input').value=''; this.querySelector('button').textContent='Subscribed';">
-            <input type="email" placeholder="Your email" aria-label="Email for newsletter" required />
+            <input type="email" name="email" placeholder="Your email" aria-label="Email for newsletter" required />
             <button class="btn btn-primary" type="submit" aria-label="Subscribe to The Aura Letter">Join</button>
           </form>
         </div>

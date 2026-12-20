@@ -533,7 +533,7 @@
 
   $$('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
-  /* Contact form — submits to Netlify Forms via AJAX, falls back to normal POST */
+  /* Contact form — submits to Formspree via AJAX, falls back to normal POST */
   const form = $('#contactForm');
   if (form) {
     form.addEventListener('submit', async (e) => {
@@ -544,9 +544,12 @@
       status.className = 'form-status';
       status.textContent = 'Sending your note…';
       try {
-        const res = await fetch('/', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        const res = await fetch(form.action, {
+          method: form.method,
+          headers: {
+            'Accept': 'application/json',
+            'Content-Type': 'application/x-www-form-urlencoded'
+          },
           body: new URLSearchParams(new FormData(form)).toString()
         });
         if (!res.ok) throw new Error(res.status);
